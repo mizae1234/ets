@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <!-- Leaf icon -->
+  <path d="M8 40C8 40 12 8 40 4C40 4 20 16 16 40C16 40 12 42 8 40Z" fill="#4DB848"/>
+  <path d="M16 40C16 40 18 16 40 4C40 4 30 14 24 40" fill="#00843D" opacity="0.7"/>
+  <!-- GULF text -->
+  <text x="48" y="38" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="36" fill="#1B365D" letter-spacing="2">GULF</text>
+</svg>
